@@ -60,6 +60,7 @@ router.post("/login", async (req, res) => {
             });
         }
 
+        console.log("JWT secret available in auth route:", Boolean(process.env.JWT_SECRET));
         const token = jwt.sign(
     { id: user._id },
     process.env.JWT_SECRET,
