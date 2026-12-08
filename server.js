@@ -2,6 +2,7 @@ const express = require("express");
 const mongoose = require("mongoose");
 const cors = require("cors");
 require("dotenv").config();
+console.log("JWT_SECRET loaded:", Boolean(process.env.JWT_SECRET));
 
 const helmet = require("helmet");
 const rateLimit = require("express-rate-limit");
